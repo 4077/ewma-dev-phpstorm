@@ -1,6 +1,7 @@
 {
     "name": "fed/ewma-dev-phpstorm",
     "version": "0.1.0",
+    "license": "MIT",
     "type": "ewma-module",
     "description": "ewma module ewma-dev-phpstorm",
     "minimum-stability": "stable",
