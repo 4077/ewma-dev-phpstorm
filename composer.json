@@ -1,0 +1,12 @@
+{
+    "name": "fed/ewma-dev-phpstorm",
+    "version": "0.1.0",
+    "type": "ewma-module",
+    "description": "ewma module ewma-dev-phpstorm",
+    "minimum-stability": "stable",
+    "require": {
+        "php": ">=8.5",
+        "fed/ewma": "*",
+        "fed/std": "*"
+    }
+}
